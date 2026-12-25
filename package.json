@@ -1,0 +1,8 @@
+{
+  "name": "amigo-robado",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node amigo-robado.mjs" }
+}
